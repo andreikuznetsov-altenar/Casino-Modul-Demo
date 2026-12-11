@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Flag" clip-path="url(#clip0_7033_36094)">
+<rect id="Mask" width="20" height="14" rx="2" fill="white"/>
+<mask id="mask0_7033_36094" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="14">
+<rect id="Mask_2" width="20" height="14" rx="2" fill="white"/>
+</mask>
+<g mask="url(#mask0_7033_36094)">
+<rect id="Mask Copy" width="20" height="14" fill="#0A17A7"/>
+<path id="Rectangle 2" d="M21.9807 0.206339L15.2337 4.6663H20.0003V9.33329H15.2327L21.9807 13.7942L20.9163 15.3411L12.3811 9.6995V14.9329H7.61941V9.69853L-0.915749 15.3411L-1.98118 13.7942L4.76784 9.33329H0.000266671V4.6663H4.76589L-1.98118 0.206339L-0.915749 -1.34151L7.61941 4.30009V-0.933309H12.3811V4.30009L20.9163 -1.34151L21.9807 0.206339Z" fill="white"/>
+<path id="Line" d="M13.3343 4.43254L22.381 -1.4" stroke-width="0.666667" stroke-linecap="round" stroke="#DB1F35"/>
+<path id="Line Copy 2" d="M14.2948 9.58826L22.4047 14.9452" stroke-width="0.666667" stroke-linecap="round" stroke="#DB1F35"/>
+<path id="Line Copy" d="M5.71824 4.41733L-2.74106 -1.16969" stroke-width="0.666667" stroke-linecap="round" stroke="#DB1F35"/>
+<path id="Line Copy 3" d="M6.63574 9.52343L-2.74106 15.6173" stroke-width="0.666667" stroke-linecap="round" stroke="#DB1F35"/>
+<path id="Rectangle 2 Copy 3" d="M0 8.4H8.57143V14H11.4286V8.4H20V5.6H11.4286V0H8.57143V5.6H0V8.4Z" fill-rule="evenodd" clip-rule="evenodd" fill="#E6273E"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_7033_36094">
+<rect width="20" height="14" fill="white"/>
+</clipPath>
+</defs>
+</svg>
